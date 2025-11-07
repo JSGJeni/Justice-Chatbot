@@ -6,7 +6,7 @@ recognizer = sr.Recognizer()
 engine = pyttsx3.init()
 
 # Replace this with your actual cohere API key
-cohere_client = cohere.Client('dHSL7yHsPR3tbxDTciQswNzJrKVm0magwzaTVNXI')
+cohere_client = cohere.Client('[REDACTED_BY_KEYGUARDIAN]')
 
 def listen():
     with sr.Microphone() as source:
